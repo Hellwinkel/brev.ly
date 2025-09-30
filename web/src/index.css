@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans: "Open Sans", sans-serif;
+
+	--color-blue-base: #2c46b1;
+	--color-blue-dark: #2c4091;
+
+	--color-danger: #b12c4d;
+
+	--color-grayscale-100: #f9f9fb;
+	--color-grayscale-200: #e4e6ec;
+	--color-grayscale-300: #cdcfd5;
+	--color-grayscale-400: #74798b;
+	--color-grayscale-500: #4d505c;
+	--color-grayscale-600: #1f2025;
+}
+
+@layer components {
+	.content-container {
+		@apply bg-grayscale-100 rounded-lg;
+	}
+
+	.title-lg {
+		@apply text-lg font-bold text-grayscale-600 leading-6 w-fit;
+	}
+
+	.title-xl {
+		@apply text-2xl font-bold text-grayscale-600 leading-6 w-fit;
+	}
+}
+
+@layer utilities {
+	@keyframes fade-in {
+		from {
+			opacity: 0;
+		}
+		to {
+			opacity: 1;
+		}
+	}
+
+	.animate-fade-in {
+		animation: fade-in 0.25s ease 0.75s both;
+	}
+}
